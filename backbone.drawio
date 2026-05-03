@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="l5TU1uol05zaXFOUpfyJ">
+    <mxGraphModel dx="1868" dy="1126" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-1" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="第五章：具身应用与未来趋势" vertex="1">
+          <mxGeometry height="332" width="265" x="174" y="774" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-2" parent="zUv5u2Zb6zIDvZlwnNru-1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Sim-to-Real 闭环" vertex="1">
+          <mxGeometry height="54" width="150" x="66" y="43" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-3" parent="zUv5u2Zb6zIDvZlwnNru-1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="生物力学与医疗仿真" vertex="1">
+          <mxGeometry height="54" width="174" x="54" y="147" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-4" parent="zUv5u2Zb6zIDvZlwnNru-1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="刚柔耦合统一框架展望" vertex="1">
+          <mxGeometry height="54" width="190" x="46" y="251" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-5" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="第四章：可微驱动与物化渲染" vertex="1">
+          <mxGeometry height="124" width="466" x="73" y="576" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-6" parent="zUv5u2Zb6zIDvZlwnNru-5" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="可微物理求解器" vertex="1">
+          <mxGeometry height="54" width="142" x="46" y="43" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-7" parent="zUv5u2Zb6zIDvZlwnNru-5" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="极分解与一致性约束" vertex="1">
+          <mxGeometry height="54" width="174" x="263" y="43" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-8" edge="1" parent="zUv5u2Zb6zIDvZlwnNru-5" source="zUv5u2Zb6zIDvZlwnNru-6" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="zUv5u2Zb6zIDvZlwnNru-7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-9" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="第三章：生成式物理资产建模" vertex="1">
+          <mxGeometry height="284" width="540" x="37" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-10" parent="zUv5u2Zb6zIDvZlwnNru-9" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="运动学图谱与关节生成" vertex="1">
+          <mxGeometry height="54" width="190" x="62" y="71" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-11" parent="zUv5u2Zb6zIDvZlwnNru-9" style="rhombus;strokeWidth=2;whiteSpace=wrap;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="多模态指令引导" vertex="1">
+          <mxGeometry height="166" width="166" x="344" y="67" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-12" parent="zUv5u2Zb6zIDvZlwnNru-9" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="基于Flow的动力学参数预测" vertex="1">
+          <mxGeometry height="54" width="224" x="46" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-13" edge="1" parent="zUv5u2Zb6zIDvZlwnNru-9" source="zUv5u2Zb6zIDvZlwnNru-10" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.28;rounded=0;" target="zUv5u2Zb6zIDvZlwnNru-11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="98" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-14" edge="1" parent="zUv5u2Zb6zIDvZlwnNru-9" source="zUv5u2Zb6zIDvZlwnNru-12" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.72;rounded=0;" target="zUv5u2Zb6zIDvZlwnNru-11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="202" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-15" parent="1" style="whiteSpace=wrap;strokeWidth=2;verticalAlign=top;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="第二章：物理与几何表示基础" vertex="1">
+          <mxGeometry height="124" width="573" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-16" parent="zUv5u2Zb6zIDvZlwnNru-15" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="神经几何表示: 3DGS/NeRF" vertex="1">
+          <mxGeometry height="54" width="218" x="46" y="43" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-17" parent="zUv5u2Zb6zIDvZlwnNru-15" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="物理仿真基元: MPM/PBD" vertex="1">
+          <mxGeometry height="54" width="205" x="339" y="43" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-18" edge="1" parent="zUv5u2Zb6zIDvZlwnNru-15" source="zUv5u2Zb6zIDvZlwnNru-16" style="curved=1;startArrow=block;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="zUv5u2Zb6zIDvZlwnNru-17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-19" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="物理AI与生成式世界模型综述架构" vertex="1">
+          <mxGeometry height="78" width="260" x="643" y="43" as="geometry" />
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-20" edge="1" parent="1" source="zUv5u2Zb6zIDvZlwnNru-15" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="zUv5u2Zb6zIDvZlwnNru-9" value="提供表示基础">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-21" edge="1" parent="1" source="zUv5u2Zb6zIDvZlwnNru-9" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="zUv5u2Zb6zIDvZlwnNru-5" value="提供物理模型">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zUv5u2Zb6zIDvZlwnNru-22" edge="1" parent="1" source="zUv5u2Zb6zIDvZlwnNru-5" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="zUv5u2Zb6zIDvZlwnNru-1" value="赋能下游任务">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
