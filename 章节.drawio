@@ -1,9 +1,184 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="GqOnSveuKqPS8NIG3ILP">
-    <mxGraphModel>
+    <mxGraphModel dx="1414" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="-xJq5_VewzrCT1obisIs-1" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Physical AI Paradigms" vertex="1">
+          <mxGeometry height="54" width="212" x="20" y="696" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-2" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Gen-to-Sim" vertex="1">
+          <mxGeometry height="54" width="141" x="317" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-3" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Sim-in-Gen" vertex="1">
+          <mxGeometry height="54" width="139" x="317" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-4" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Gen-and-Sim" vertex="1">
+          <mxGeometry height="54" width="152" x="311" y="696" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-5" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Sim-Constrained Gen" vertex="1">
+          <mxGeometry height="54" width="210" x="282" y="956" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-6" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Gen-Constrained Sim" vertex="1">
+          <mxGeometry height="54" width="210" x="282" y="1216" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-7" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Simulation in NeRF" vertex="1">
+          <mxGeometry height="54" width="195" x="571" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-8" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Gaussian Splatting Physics" vertex="1">
+          <mxGeometry height="54" width="246" x="545" y="124" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-9" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Physical Feature Fields" vertex="1">
+          <mxGeometry height="54" width="224" x="556" y="228" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-10" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Simulation as Condition" vertex="1">
+          <mxGeometry height="54" width="229" x="554" y="332" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-11" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Simulation as Optimization" vertex="1">
+          <mxGeometry height="54" width="253" x="542" y="436" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-12" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Generative Programs" vertex="1">
+          <mxGeometry height="54" width="209" x="564" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-13" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Joint Learning" vertex="1">
+          <mxGeometry height="54" width="162" x="587" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-14" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Alternating Optimization" vertex="1">
+          <mxGeometry height="54" width="238" x="549" y="748" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-15" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Physics Loss" vertex="1">
+          <mxGeometry height="54" width="145" x="596" y="852" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-16" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Data Filtering" vertex="1">
+          <mxGeometry height="54" width="158" x="589" y="956" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-17" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Post-training Feedback" vertex="1">
+          <mxGeometry height="54" width="224" x="556" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-18" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Score Distillation" vertex="1">
+          <mxGeometry height="54" width="182" x="577" y="1164" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-19" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Parameter Learning" vertex="1">
+          <mxGeometry height="54" width="201" x="568" y="1268" as="geometry" />
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-20" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-1" style="curved=1;startArrow=none;endArrow=block;exitX=0.53;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="257" y="151" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-21" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-1" style="curved=1;startArrow=none;endArrow=block;exitX=0.56;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-3" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="257" y="463" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-22" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-1" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-4" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-23" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-1" style="curved=1;startArrow=none;endArrow=block;exitX=0.56;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-5" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="257" y="983" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-24" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-1" style="curved=1;startArrow=none;endArrow=block;exitX=0.53;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-6" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="257" y="1243" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-25" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-2" style="curved=1;startArrow=none;endArrow=block;exitX=0.74;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="47" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-26" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-2" style="curved=1;startArrow=none;endArrow=block;exitX=0.99;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-27" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-2" style="curved=1;startArrow=none;endArrow=block;exitX=0.74;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-9" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="255" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-28" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-3" style="curved=1;startArrow=none;endArrow=block;exitX=0.75;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-10" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="359" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-29" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-3" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-11" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-30" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-3" style="curved=1;startArrow=none;endArrow=block;exitX=0.75;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-12" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="567" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-31" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-4" style="curved=1;startArrow=none;endArrow=block;exitX=0.94;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-13" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="671" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-32" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-4" style="curved=1;startArrow=none;endArrow=block;exitX=0.94;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-14" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="775" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-33" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-5" style="curved=1;startArrow=none;endArrow=block;exitX=0.66;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-15" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="879" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-34" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-5" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-16" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-35" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-5" style="curved=1;startArrow=none;endArrow=block;exitX=0.66;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="1087" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-36" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-6" style="curved=1;startArrow=none;endArrow=block;exitX=0.82;exitY=0;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-18" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="1191" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-xJq5_VewzrCT1obisIs-37" edge="1" parent="1" source="-xJq5_VewzrCT1obisIs-6" style="curved=1;startArrow=none;endArrow=block;exitX=0.82;exitY=1;entryX=0;entryY=0.5;rounded=0;" target="-xJq5_VewzrCT1obisIs-19" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="517" y="1295" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
